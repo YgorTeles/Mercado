@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|c:\\users\\ytele\\onedrive\\desktop\\mercado\\mercado\\mercado\\mercado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|solutionrelative:mercado\\mercado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|c:\\users\\ytele\\onedrive\\desktop\\mercado\\mercado\\mercado\\estoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|solutionrelative:mercado\\estoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|c:\\users\\ytele\\onedrive\\desktop\\mercado\\mercado\\mercado\\corredor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|solutionrelative:mercado\\corredor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|c:\\users\\ytele\\onedrive\\desktop\\mercado\\mercado\\mercado\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|solutionrelative:mercado\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|c:\\users\\ytele\\onedrive\\desktop\\mercado\\mercado\\mercado\\produtoperecivel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|solutionrelative:mercado\\produtoperecivel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|c:\\users\\ytele\\onedrive\\desktop\\mercado\\mercado\\mercado\\produtonaoperecivel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|solutionrelative:mercado\\produtonaoperecivel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|c:\\users\\ytele\\onedrive\\desktop\\mercado\\mercado\\mercado\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CDB9C07-0CBC-F866-5945-5FB624434813}|Mercado\\Mercado.csproj|solutionrelative:mercado\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Main.cs",
+              "DocumentMoniker": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\Main.cs",
+              "RelativeDocumentMoniker": "Mercado\\Main.cs",
+              "ToolTip": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\Main.cs",
+              "RelativeToolTip": "Mercado\\Main.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAQwIwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T18:00:51Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Estoque.cs",
+              "DocumentMoniker": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\Estoque.cs",
+              "RelativeDocumentMoniker": "Mercado\\Estoque.cs",
+              "ToolTip": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\Estoque.cs",
+              "RelativeToolTip": "Mercado\\Estoque.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T19:40:01.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\Produto.cs",
+              "RelativeDocumentMoniker": "Mercado\\Produto.cs",
+              "ToolTip": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\Produto.cs",
+              "RelativeToolTip": "Mercado\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T19:40:04.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProdutoNaoPerecivel.cs",
+              "DocumentMoniker": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\ProdutoNaoPerecivel.cs",
+              "RelativeDocumentMoniker": "Mercado\\ProdutoNaoPerecivel.cs",
+              "ToolTip": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\ProdutoNaoPerecivel.cs",
+              "RelativeToolTip": "Mercado\\ProdutoNaoPerecivel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T21:14:24.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Mercado.cs",
+              "DocumentMoniker": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\Mercado.cs",
+              "RelativeDocumentMoniker": "Mercado\\Mercado.cs",
+              "ToolTip": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\Mercado.cs",
+              "RelativeToolTip": "Mercado\\Mercado.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T18:15:06.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProdutoPerecivel.cs",
+              "DocumentMoniker": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\ProdutoPerecivel.cs",
+              "RelativeDocumentMoniker": "Mercado\\ProdutoPerecivel.cs",
+              "ToolTip": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\ProdutoPerecivel.cs",
+              "RelativeToolTip": "Mercado\\ProdutoPerecivel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T21:14:24.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Corredor.cs",
+              "DocumentMoniker": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\Corredor.cs",
+              "RelativeDocumentMoniker": "Mercado\\Corredor.cs",
+              "ToolTip": "C:\\Users\\ytele\\OneDrive\\Desktop\\Mercado\\Mercado\\Mercado\\Corredor.cs",
+              "RelativeToolTip": "Mercado\\Corredor.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T21:22:36.873Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

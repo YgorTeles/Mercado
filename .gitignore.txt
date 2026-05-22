@@ -1,0 +1,14 @@
+# Pastas de compilação (O lixo pesado que muda toda hora)
+[Bb]in/
+[Oo]bj/
+
+# Arquivos ocultos e de configuração pessoal do Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Arquivos de log e testes
+*.log
+TestResults/
